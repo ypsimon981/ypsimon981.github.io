@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T05:02:57.588Z",
+  "checked_at": "2026-12-14T22:30:45.371Z",
   "ports": [
     {
       "id": "civitavecchia",
@@ -7,7 +7,7 @@
       "provider_id": "civitavecchia",
       "status": "ok",
       "count": 85,
-      "fetched_at": "2026-12-14T05:00:41.524Z"
+      "fetched_at": "2026-12-14T22:28:40.026Z"
     },
     {
       "id": "ancona",
@@ -34,17 +34,15 @@
       "id": "cagliari",
       "name": "Cagliari",
       "provider_id": "52",
-      "status": "ok",
-      "count": 10,
-      "fetched_at": "2026-12-14T05:01:06.261Z"
+      "status": "source_error",
+      "error": ", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 401: Unauthorized\n"
     },
     {
       "id": "catania",
       "name": "Catania",
       "provider_id": "50",
-      "status": "ok",
-      "count": 4,
-      "fetched_at": "2026-12-14T05:01:10.347Z"
+      "status": "source_error",
+      "error": ", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 401: Unauthorized\n"
     },
     {
       "id": "genova",
@@ -134,9 +132,8 @@
       "id": "taranto",
       "name": "Taranto",
       "provider_id": "51",
-      "status": "ok",
-      "count": 1,
-      "fetched_at": "2026-12-14T05:02:38.935Z"
+      "status": "source_error",
+      "error": ", line 492, in _call_chain\n    result = func(*args)\n             ^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 639, in http_error_default\n    raise HTTPError(req.full_url, code, msg, hdrs, fp)\nurllib.error.HTTPError: HTTP Error 401: Unauthorized\n"
     },
     {
       "id": "trapani",
