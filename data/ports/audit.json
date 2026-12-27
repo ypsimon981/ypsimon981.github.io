@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T16:09:22.761Z",
+  "checked_at": "2026-12-27T20:40:56.401Z",
   "ports": [
     {
       "id": "civitavecchia",
@@ -7,7 +7,7 @@
       "provider_id": "civitavecchia",
       "status": "ok",
       "count": 65,
-      "fetched_at": "2026-12-27T16:07:15.906Z"
+      "fetched_at": "2026-12-27T20:38:47.592Z"
     },
     {
       "id": "ancona",
@@ -36,7 +36,7 @@
       "provider_id": "52",
       "status": "ok",
       "count": 13,
-      "fetched_at": "2026-12-27T16:07:40.263Z"
+      "fetched_at": "2026-12-27T20:39:12.021Z"
     },
     {
       "id": "catania",
@@ -44,7 +44,7 @@
       "provider_id": "50",
       "status": "ok",
       "count": 5,
-      "fetched_at": "2026-12-27T16:07:43.569Z"
+      "fetched_at": "2026-12-27T20:39:14.842Z"
     },
     {
       "id": "genova",
@@ -136,7 +136,7 @@
       "provider_id": "51",
       "status": "ok",
       "count": 1,
-      "fetched_at": "2026-12-27T16:09:06.331Z"
+      "fetched_at": "2026-12-27T20:40:38.939Z"
     },
     {
       "id": "trapani",
