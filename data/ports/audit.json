@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T10:55:42.461Z",
+  "checked_at": "2026-12-29T18:50:15.864Z",
   "ports": [
     {
       "id": "civitavecchia",
@@ -7,7 +7,7 @@
       "provider_id": "civitavecchia",
       "status": "ok",
       "count": 59,
-      "fetched_at": "2026-12-29T10:52:28.671Z"
+      "fetched_at": "2026-12-29T18:48:06.295Z"
     },
     {
       "id": "ancona",
@@ -34,15 +34,17 @@
       "id": "cagliari",
       "name": "Cagliari",
       "provider_id": "52",
-      "status": "source_error",
-      "error": "lient.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error _ssl.c:994: The handshake operation timed out>\n"
+      "status": "ok",
+      "count": 12,
+      "fetched_at": "2026-12-29T18:48:30.298Z"
     },
     {
       "id": "catania",
       "name": "Catania",
       "provider_id": "50",
-      "status": "source_error",
-      "error": "lient.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error _ssl.c:994: The handshake operation timed out>\n"
+      "status": "ok",
+      "count": 6,
+      "fetched_at": "2026-12-29T18:48:33.349Z"
     },
     {
       "id": "genova",
@@ -132,8 +134,9 @@
       "id": "taranto",
       "name": "Taranto",
       "provider_id": "51",
-      "status": "source_error",
-      "error": "lient.HTTPSConnection, req,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py\", line 1360, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error _ssl.c:994: The handshake operation timed out>\n"
+      "status": "ok",
+      "count": 1,
+      "fetched_at": "2026-12-29T18:49:57.779Z"
     },
     {
       "id": "trapani",
