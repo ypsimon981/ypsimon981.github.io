@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-30T07:54:53.029Z",
+  "checked_at": "2026-12-30T16:05:35.060Z",
   "ports": [
     {
       "id": "civitavecchia",
       "name": "Civitavecchia",
       "provider_id": "civitavecchia",
       "status": "ok",
-      "count": 56,
-      "fetched_at": "2026-12-30T07:52:47.084Z"
+      "count": 65,
+      "fetched_at": "2026-12-30T16:02:58.165Z"
     },
     {
       "id": "ancona",
@@ -36,15 +36,14 @@
       "provider_id": "52",
       "status": "ok",
       "count": 12,
-      "fetched_at": "2026-12-30T07:53:10.392Z"
+      "fetched_at": "2026-12-30T16:03:38.634Z"
     },
     {
       "id": "catania",
       "name": "Catania",
       "provider_id": "50",
-      "status": "ok",
-      "count": 6,
-      "fetched_at": "2026-12-30T07:53:13.539Z"
+      "status": "source_error",
+      "error": "cv_into\n    return self.read(nbytes, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py\", line 1116, in read\n    return self._sslobj.read(len, buffer)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTimeoutError: The read operation timed out\n"
     },
     {
       "id": "genova",
@@ -136,7 +135,7 @@
       "provider_id": "51",
       "status": "ok",
       "count": 1,
-      "fetched_at": "2026-12-30T07:54:36.495Z"
+      "fetched_at": "2026-12-30T16:05:20.822Z"
     },
     {
       "id": "trapani",
